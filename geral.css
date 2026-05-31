@@ -1,0 +1,26 @@
+/* Estilos básicos de texto e fundo da página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+h2 {
+    color: #333;
+    font-size: 1.4rem;
+    margin: 15px 0 10px 0;
+}
+
+p {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.4;
+}
